@@ -4,11 +4,11 @@ This project develops a machine learning solution to predict customer churn for 
 The project analyzes customer behavior patterns, usage data, and service preferences to create a classification model that predicts whether a customer will churn. The final model achieves 94% accuracy and provides actionable insights for the marketing team to reduce customer departure rates.
 
 ## 💡Business and Data Understanding
-**Stakeholder Audience:**
+- **Stakeholder Audience:**
 The primary stakeholder is the head of marketing at SyriaTel, who needs data-driven insights to develop effective customer retention strategies. Secondary stakeholders include customer service management and business leadership who can implement operational changes based on the findings.
-**Business Problem:**
+- **Business Problem:**
 SyriaTel faces customer churn that directly impacts revenue and growth. Each churned customer represents lost revenue and increased acquisition costs to replace them. The company needs to move from reactive to proactive retention by identifying at-risk customers before they leave and implementing targeted interventions.
-**Dataset:**
+- **Dataset:**
 The analysis uses SyriaTel's customer dataset containing 3,333 customer records with 21 features including:
 
 Customer demographics (state, account length)
