@@ -44,6 +44,7 @@ XGBoost emerged as the top performer and was selected for hyperparameter tuning 
 
 ## 🏆Evaluation
 The final XGBoost model demonstrates strong predictive performance:
+
 **Overall Performance:**
 
         - Accuracy: 94% - Correctly predicts 940 out of 1000 customers
@@ -53,6 +54,7 @@ The final XGBoost model demonstrates strong predictive performance:
 
 **Business Impact Metrics:**
 The model successfully balances the need to catch churning customers while minimizing false alarms. The 77% recall means the company can proactively reach 77 out of every 100 customers who would otherwise leave, while the 96% precision ensures retention efforts aren't wasted on customers unlikely to churn.
+
 **Feature Importance:**
 The most predictive factors for churn are:
 - International plan status (13.7% importance)
@@ -66,6 +68,7 @@ The model was validated using cross-validation during hyperparameter tuning and 
 
 # 🎬Conclusion
 This analysis successfully developed a predictive churn model that exceeds the target performance metrics of 75% accuracy and 70% recall. The model provides SyriaTel with a powerful tool to identify at-risk customers and reveals several actionable insights:
+
 **Key Findings:**
 
 - Customers without international plans or voicemail services are significantly more likely to churn
