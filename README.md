@@ -1,4 +1,4 @@
-# 🔄 SyrialTel Telecom-Customer-Churn
+# 🔄 SyrialTel Telecom Customer Churn Analysis
 ## 🔍Overview
 This project develops a machine learning solution to predict customer churn for SyriaTel, a telecommunications company. Customer churn represents a significant business challenge, as each departing customer results in lost revenue and increased acquisition costs. By building a predictive model, SyriaTel can proactively identify at-risk customers and implement targeted retention strategies before customers actually leave.
 The project analyzes customer behavior patterns, usage data, and service preferences to create a classification model that predicts whether a customer will churn. The final model achieves 94% accuracy and provides actionable insights for the marketing team to reduce customer departure rates.
@@ -86,6 +86,9 @@ This analysis successfully developed a predictive churn model that exceeds the t
 **Expected Impact:**
 Implementation of these recommendations could reduce churn by 25%, resulting in significant revenue retention and reduced customer acquisition costs. The predictive model enables proactive intervention rather than reactive damage control, fundamentally changing how SyriaTel approaches customer retention.
 The project demonstrates the value of data-driven decision making in telecommunications and provides a scalable framework for ongoing churn prediction and prevention efforts.
+
+# 🛠Tools Used
+Python:  Data cleaning, preprocessing, exploratory analysis and modelling (pandas, plotly, numpy, seaborn, matplotlib, sklearn)
 
 # For More Information
 See the full analysis in the [Jupyter Notebook](https://github.com/FaithWambugu/Telecom-Customer-Churn/blob/main/Notebook%20PDF/SyriaTel%20Customer%20Churn%20Notebook.pdf) or review this [Presentation](https://github.com/FaithWambugu/Telecom-Customer-Churn/blob/main/Presentation/SyriaTel%20Customer%20Churn%20Presentation.pdf).
