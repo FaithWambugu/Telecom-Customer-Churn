@@ -9,7 +9,7 @@ The primary stakeholder is the head of marketing at SyriaTel, who needs data-dri
 - **Business Problem:**
 SyriaTel faces customer churn that directly impacts revenue and growth. Each churned customer represents lost revenue and increased acquisition costs to replace them. The company needs to move from reactive to proactive retention by identifying at-risk customers before they leave and implementing targeted interventions.
 - **Dataset:**
-The analysis uses SyriaTel's customer dataset containing 3,333 customer records with 21 features including:
+The analysis uses SyriaTel's customer [dataset]() containing 3,333 customer records with 21 features including:
 
     - Customer demographics (state, account length)
     - Service plans (international plan, voicemail plan)
@@ -83,3 +83,6 @@ This analysis successfully developed a predictive churn model that exceeds the t
 **Expected Impact:**
 Implementation of these recommendations could reduce churn by 25%, resulting in significant revenue retention and reduced customer acquisition costs. The predictive model enables proactive intervention rather than reactive damage control, fundamentally changing how SyriaTel approaches customer retention.
 The project demonstrates the value of data-driven decision making in telecommunications and provides a scalable framework for ongoing churn prediction and prevention efforts.
+
+# For More Information
+See the full analysis in the [Jupyter Notebook]() or review this [Presentation]().
