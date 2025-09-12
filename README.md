@@ -24,17 +24,17 @@ The dataset shows a class imbalance with only 14.5% of customers churning, makin
 The modeling process involved testing multiple machine learning algorithms to find the most effective approach for predicting customer churn:
 **Models Tested:**
 
-        - *Logistic Regression* - Baseline linear model achieving 87% accuracy
-        - *Decision Tree* - Tree-based model with 91% accuracy
-        - *Random Forest* - Ensemble method achieving 94% accuracy
-        - *XGBoost* - Gradient boosting algorithm with 95% accuracy
+        - Logistic Regression - Baseline linear model achieving 87% accuracy
+        - Decision Tree - Tree-based model with 91% accuracy
+        - Random Forest - Ensemble method achieving 94% accuracy
+        - XGBoost - Gradient boosting algorithm with 95% accuracy
 
 **Data Preprocessing:**
 
-Feature engineering including call intensity calculations and categorical binning
-Encoding categorical variables using label encoding and one-hot encoding
-Standard scaling for numerical features
-SMOTE (Synthetic Minority Oversampling Technique) to address class imbalance
+- Feature engineering including call intensity calculations and categorical binning
+- Encoding categorical variables using label encoding and one-hot encoding
+- Standard scaling for numerical features
+- SMOTE (Synthetic Minority Oversampling Technique) to address class imbalance
 
 **Model Selection:**
 XGBoost emerged as the top performer and was selected for hyperparameter tuning using RandomizedSearchCV. The final optimized model used:
