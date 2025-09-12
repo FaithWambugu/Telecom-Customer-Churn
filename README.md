@@ -85,4 +85,4 @@ Implementation of these recommendations could reduce churn by 25%, resulting in 
 The project demonstrates the value of data-driven decision making in telecommunications and provides a scalable framework for ongoing churn prediction and prevention efforts.
 
 # For More Information
-See the full analysis in the [Jupyter Notebook](https://github.com/FaithWambugu/Telecom-Customer-Churn/blob/main/Notebook%20PDF/SyriaTel%20Customer%20Churn%20Notebook.pdf) or review this [Presentation](Presentation/SyriaTel Customer Churn Presentation.pdf).
+See the full analysis in the [Jupyter Notebook](https://github.com/FaithWambugu/Telecom-Customer-Churn/blob/main/Notebook%20PDF/SyriaTel%20Customer%20Churn%20Notebook.pdf) or review this [Presentation](https://github.com/FaithWambugu/Telecom-Customer-Churn/blob/main/Presentation/SyriaTel%20Customer%20Churn%20Presentation.pdf).
