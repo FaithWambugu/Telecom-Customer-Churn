@@ -11,12 +11,12 @@ SyriaTel faces customer churn that directly impacts revenue and growth. Each chu
 - **Dataset:**
 The analysis uses SyriaTel's customer dataset containing 3,333 customer records with 21 features including:
 
-Customer demographics (state, account length)
-Service plans (international plan, voicemail plan)
-Usage patterns (day/evening/night minutes and calls)
-Billing information (charges across different time periods)
-Customer service interactions
-Churn status (target variable)
+    -Customer demographics (state, account length)
+    Service plans (international plan, voicemail plan)
+    Usage patterns (day/evening/night minutes and calls)
+    Billing information (charges across different time periods)
+    Customer service interactions
+    Churn status (target variable)
 
 The dataset shows a class imbalance with only 14.5% of customers churning, making it a binary classification problem that requires careful handling to ensure the model can effectively identify the minority class.
 
