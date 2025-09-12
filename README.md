@@ -87,6 +87,34 @@ This analysis successfully developed a predictive churn model that exceeds the t
 Implementation of these recommendations could reduce churn by 25%, resulting in significant revenue retention and reduced customer acquisition costs. The predictive model enables proactive intervention rather than reactive damage control, fundamentally changing how SyriaTel approaches customer retention.
 The project demonstrates the value of data-driven decision making in telecommunications and provides a scalable framework for ongoing churn prediction and prevention efforts.
 
+# 📝Getting Started
+To explore or replicate this analysis locally, follow the steps below:
+
+1. 📦 Clone the Repository
+       git clone https://github.com/your-username/Telecom-Customer-Churn.git
+       cd Telecom-Customer-Churn
+2. 🐍 Set Up Your Conda Environment
+Make sure you have [Anaconda](https://www.anaconda.com/) installed. Then run:
+
+conda create --name Telecom-Customer_Churn python=3.10
+conda activate Telecom-Customer-Churn
+3. 📚 Install Required Packages
+You can install the required Python libraries using:
+
+pip install pandas numpy matplotlib seaborn plotly numpy sklearn
+4. 📁 Load the Dataset
+Ensure the dataset is organized in the following folder structure:
+
+data/
+└── Telecom Customer Churn.csv
+    
+Then, in your Python script or notebook, load the data using:
+
+import pandas as pd
+
+churn_data = pd.read_csv("data/Telecom Customer Churn.csv")
+   
+
 # 🛠Tools Used
 Python:  Data cleaning, preprocessing, exploratory analysis and modelling (pandas, plotly, numpy, seaborn, matplotlib, sklearn)
 
